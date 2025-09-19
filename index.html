@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register Form - Prasanna U D</title>
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        .container {
+            background-color: #fff;
+            max-width: 500px;
+            margin: auto;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 20px;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .skills {
+            margin-top: 20px;
+        }
+
+        .skills ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 25px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            text-align: center;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Register Form</h2>
+        <form id="registerForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" value="Prasanna U D" required>
+
+            <label for="email">Email ID:</label>
+            <input type="email" id="email" value="24bsit246prasannaud@skacas.ac.in" required>
+
+            <div class="skills">
+                <label>Skills Used Here:</label>
+                <ul>
+                    <li><strong>HTML:</strong> Structure of the form</li>
+                    <li><strong>CSS:</strong> Styling and layout</li>
+                    <li><strong>JavaScript:</strong> Form validation and interaction</li>
+                </ul>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="footer">
+            &copy; 2025 | Designed by Prasanna U D
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("registerForm").addEventListener("submit", function(e) {
+            e.preventDefault(); // Prevent actual submission
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+
+            alert("Form Submitted!\n\nName: " + name + "\nEmail: " + email);
+        });
+    </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
